@@ -1,0 +1,2986 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:spyglass"
+    },
+    "title": "Extended Catalogue",
+    "description": "An Expansive Portfolio",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "existence_smp:spyglass/paintings",
+  "criteria": {
+    "alpha": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:alpha"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "an_intruder": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:an_intruder"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "ancestor": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:ancestor"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "anchor": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:anchor"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "aquaculture": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:aquaculture"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "aurorae": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:aurorae"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "awful_housing": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:awful_housing"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "beachside": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:beachside"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "best_friend": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:best_friend"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "beta": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:beta"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "bliss": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:bliss"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "blossoms": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:blossoms"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "boscage": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:boscage"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "bouquet_edition": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:bouquet_edition"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "bubbles": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:bubbles"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "caricature": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:caricature"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "cat": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:cat"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "cave_game": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:cave_game"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "cherry_moon": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:cherry_moon"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "cloth": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:cloth"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "cloud_cuckoo": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:cloud_cuckoo"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "crusty": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:crusty"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "death": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:death"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "distant_peaks": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:distant_peaks"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "disturbance": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:disturbance"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "drippy": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:drippy"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "ecotonal_pareidolia": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:ecotonal_pareidolia"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "endy_warhol": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:endy_warhol"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "escapeless": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:escapeless"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "eye": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:eye"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "farlander": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:farlander"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "feather_falling": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:feather_falling"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "film": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:film"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "fox": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:fox"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "fra_lippo_lippi": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:fra_lippo_lippi"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "gears": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:gears"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "generator": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:generator"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "giant": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:giant"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "greatsword": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:greatsword"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "grisaille": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:grisaille"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "gulls": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:gulls"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "harvest_moon": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:harvest_moon"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "heartbeat": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:heartbeat"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "hearth_rug": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:hearth_rug"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "heavens_ladder": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:heavens_ladder"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "heirloom": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:heirloom"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "horn_gates_of": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:horn_gates_of"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "iconography": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:iconography"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "in_situ": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:in_situ"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "interstice": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:interstice"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "ivory_gates_of": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:ivory_gates_of"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "java": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:java"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "jazz_town": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:jazz_town"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "john_devouring_his_son": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:john_devouring_his_son"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "journeys_end": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:journeys_end"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "justice": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:justice"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "keeping_up": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:keeping_up"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "life_cycle": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:life_cycle"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "lost_wax": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:lost_wax"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "luminescent": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:luminescent"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "macabre": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:macabre"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "macabre_alt": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:macabre_alt"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "macrocosm": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:macrocosm"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "medley": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:medley"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "mode_creative": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:mode_creative"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "moonlight_tower": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:moonlight_tower"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "morning_on_the_seine": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:morning_on_the_seine"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "mountains": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:mountains"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "never_blooming_wattle": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:never_blooming_wattle"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "nyctinasty": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:nyctinasty"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "oak_door": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:oak_door"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "operator": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:operator"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "parrot": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:parrot"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "perennial": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:perennial"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "picturesque": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:picturesque"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "pixel_gobelin": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:pixel_gobelin"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "post_mortem": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:post_mortem"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "prickle": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:prickle"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "pyramid": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:pyramid"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "rainbows": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:rainbows"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "rainbows_alt": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:rainbows_alt"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "rainbows_trans": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:rainbows_trans"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "rainforest": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:rainforest"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "rana": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:rana"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "randomtickspeed": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:randomtickspeed"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "red_dawn": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:red_dawn"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "rich_topsoil": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:rich_topsoil"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "rising_sun_and_fading_death": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:rising_sun_and_fading_death"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "rosemalling": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:rosemalling"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "sandstones": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:sandstones"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "serpent": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:serpent"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "shapes": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:shapes"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "slime_chunk": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:slime_chunk"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "squid_games": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:squid_games"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "stair_hall": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:stair_hall"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "stalks": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:stalks"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "statue": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:statue"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "still_life": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:still_life"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "storm": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:storm"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "sunflower": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:sunflower"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "sunrise_sparse": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:sunrise_sparse"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "table": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:table"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "the_far_lands": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:the_far_lands"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "the_far_lands_alt": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:the_far_lands_alt"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "the_foils": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:the_foils"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "the_painting_at_end_of_catalogue": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:the_painting_at_end_of_catalogue"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "the_scream": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:the_scream"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "traveller": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:traveller"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "tussie_mussie": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:tussie_mussie"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "underworld": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:underworld"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "underworld_2": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:underworld_2"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "unwrap": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:unwrap"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "verdigris": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:verdigris"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "vernal": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:vernal"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "vice": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:vice"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "virtuosi_pas_de_deux": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:virtuosi_pas_de_deux"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "void_manor": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:void_manor"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "waves": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:waves"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "we_need_to_go_deeper": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:we_need_to_go_deeper"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "wildstyle": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:wildstyle"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "windmill_field": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:windmill_field"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "wrong_side": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:wrong_side"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "yonder": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:yonder"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "chaos": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:chaos"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "decay": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:decay"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "ether": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:ether"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "fauna": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:fauna"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "flora": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:flora"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "frost": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:frost"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "ichor": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:ichor"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "life": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:life"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "light": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:light"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "night": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:night"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "nullity": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:nullity"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    },
+    "order": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:painting",
+                "minecraft:components": {
+                  "minecraft:painting/variant": "portfolio:order"
+                }
+              }
+            }
+          }
+        },
+        "item": {
+          "items": ["minecraft:spyglass"]
+        }
+      }
+    }
+  }
+}
