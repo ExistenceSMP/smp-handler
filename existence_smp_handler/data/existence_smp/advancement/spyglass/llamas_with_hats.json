@@ -15,28 +15,24 @@
     "carl": {
       "trigger": "minecraft:using_item",
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type_specific": {
-                "type": "minecraft:player",
-                "looking_at": {
-                  "type": "minecraft:llama",
-                  "equipment": {
-                    "body": {
-                      "items": "minecraft:lime_carpet"
-                    }
-                  },
-                  "components": {
-                    "minecraft:llama/variant": "gray"
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:components": {
+                  "minecraft:llama/variant": "gray"
+                },
+                "minecraft:equipment": {
+                  "body": {
+                    "items": "minecraft:lime_carpet"
                   }
                 }
               }
             }
           }
-        ],
+        },
         "item": {
           "items": [
             "minecraft:spyglass"
@@ -47,28 +43,24 @@
     "paul": {
       "trigger": "minecraft:using_item",
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type_specific": {
-                "type": "minecraft:player",
-                "looking_at": {
-                  "type": "minecraft:llama",
-                  "equipment": {
-                    "body": {
-                      "items": "minecraft:red_carpet"
-                    }
-                  },
-                  "components": {
-                    "minecraft:llama/variant": "creamy"
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:components": {
+                  "minecraft:llama/variant": "creamy"
+                },
+                "minecraft:equipment": {
+                  "body": {
+                    "items": "minecraft:red_carpet"
                   }
                 }
               }
             }
           }
-        ],
+        },
         "item": {
           "items": [
             "minecraft:spyglass"

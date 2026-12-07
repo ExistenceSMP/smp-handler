@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:painting",
+  "result": {
+    "components": {
+      "minecraft:painting/variant": "portfolio:john_devouring_his_son"
+    },
+    "count": 1,
+    "id": "minecraft:painting"
+  }
+}

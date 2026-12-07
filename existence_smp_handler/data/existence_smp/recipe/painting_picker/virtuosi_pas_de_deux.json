@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:painting",
+  "result": {
+    "components": {
+      "minecraft:painting/variant": "portfolio:virtuosi_pas_de_deux"
+    },
+    "count": 1,
+    "id": "minecraft:painting"
+  }
+}

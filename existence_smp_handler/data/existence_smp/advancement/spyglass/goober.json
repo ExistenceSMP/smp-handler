@@ -15,24 +15,21 @@
     "requirement": {
       "trigger": "minecraft:using_item",
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type_specific": {
-                "type": "player",
-                "looking_at": {
-                  "type": "minecraft:cat",
-                  "components": {
-                    "minecraft:custom_name": "Goober",
-                    "minecraft:cat/variant": "minecraft:red"
-                  }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "looking_at": {
+                "minecraft:entity_type": "minecraft:cat",
+                "minecraft:components": {
+                  "minecraft:cat/variant": "minecraft:red",
+                  "minecraft:custom_name": "Goober"
                 }
               }
             }
           }
-        ],
+        },
         "item": {
           "items": [
             "minecraft:spyglass"

@@ -3,7 +3,19 @@
     "minecraft:earth",
     "minecraft:fire",
     "minecraft:water",
-    "minecraft:wind"
+    "minecraft:wind",
+    "portfolio:chaos",
+    "portfolio:decay",
+    "portfolio:ether",
+    "portfolio:fauna",
+    "portfolio:flora",
+    "portfolio:frost",
+    "portfolio:ichor",
+    "portfolio:life",
+    "portfolio:light",
+    "portfolio:night",
+    "portfolio:nullity",
+    "portfolio:order"
   ],
   "replace": false
 }

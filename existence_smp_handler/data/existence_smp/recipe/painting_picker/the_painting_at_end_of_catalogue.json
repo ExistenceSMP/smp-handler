@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:painting",
+  "result": {
+    "components": {
+      "minecraft:painting/variant": "portfolio:the_painting_at_end_of_catalogue"
+    },
+    "count": 1,
+    "id": "minecraft:painting"
+  }
+}
