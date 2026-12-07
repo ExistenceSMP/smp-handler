@@ -22,8 +22,8 @@ execute if score team_alive exi_uhc matches 1 run function existence_smp:uhc/end
 
 #DAY
 execute store result score gamerule uhc_day run gamerule advance_time
-execute store result score current_day uhc_day run time query day
-execute store result score current_daytime uhc_day run time query daytime
+execute store result score current_day uhc_day run time query minecraft:day repetition
+execute store result score current_daytime uhc_day run time query minecraft:day
 execute if score current_day uhc_day matches 6 if score gamerule uhc_day matches 1 run function existence_smp:uhc/pause_daylight_cycle
 
 function existence_smp:uhc/team_code
