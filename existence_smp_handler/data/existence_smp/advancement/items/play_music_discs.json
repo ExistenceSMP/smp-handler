@@ -627,6 +627,34 @@
           ]
         }
       }
+    },
+    "flurry": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "block": {
+                  "blocks": [
+                    "minecraft:jukebox"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:match_tool",
+              "predicate": {
+                "items": [
+                  "minecraft:music_disc_flurry"
+                ]
+              }
+            }
+          ]
+        }
+      }
     }
   }
 }
