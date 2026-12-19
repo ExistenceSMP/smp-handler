@@ -37,7 +37,7 @@ clear @a
 give @a minecraft:compass
 
 title @a title {"text":"Existence Community","bold":true,"color":"red"}
-title @a subtitle {"text":"10th Anniversary UHC","bold":false,"color":"gray"}
+title @a subtitle {"text":"5th Legacy Reunion UHC","bold":false,"color":"gray"}
 
 tellraw @a ["",{"text":"Worldborder Shrinking in 20 Minutes","bold":false,"color":"red"}]
 tellraw @a ["",{"text":"Starting size ","color":"gray"},{"text":"3500 blocks wide ","color":"red"},{"text":"Shrinking to ","color":"gray"},{"text":"100 blocks wide ","color":"red"},{"text":"in ","color":"gray"},{"text":"20 Minutes","color":"red"}]
