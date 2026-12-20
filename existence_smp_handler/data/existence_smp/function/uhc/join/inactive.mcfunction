@@ -1,4 +1,4 @@
-spreadplayers -356 -225 5 24 true @s
+spreadplayers -250 250 5 24 true @s
 gamemode adventure @s
 
 tag @a[tag=alive] remove alive

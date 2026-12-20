@@ -1,4 +1,4 @@
-fill -306 127 -175 -406 127 -275 barrier replace air
+fill -200 127 200 -300 127 300 barrier replace air
 
 time set day
 weather clear
@@ -16,13 +16,13 @@ gamerule spawn_monsters false
 gamerule mob_griefing false
 gamerule locator_bar true
 
-worldborder center -356 -225
+worldborder center -250 250
 worldborder set 100
 worldborder warning distance 0
 function existence_smp:uhc/schedule_clear
 
-spreadplayers -356 -225 5 24 false @a
-spawnpoint @a -356 128 -225
+spreadplayers -250 250 5 24 false @a
+spawnpoint @a -250 128 250
 gamemode adventure @a
 effect clear @a
 
