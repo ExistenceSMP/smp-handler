@@ -1,4 +1,4 @@
-fill -200 127 200 -300 127 300 air replace barrier
+fill -50 127 -50 50 127 50 air replace barrier
 
 time set 0
 weather rain 1t
@@ -16,7 +16,7 @@ gamerule spawn_monsters true
 gamerule mob_griefing true
 gamerule locator_bar false
 
-worldborder center -250 250
+worldborder center 0 0
 worldborder set 3500
 worldborder warning distance 100
 schedule function existence_smp:uhc/worldborder/shrink 1200s
@@ -24,8 +24,8 @@ schedule function existence_smp:uhc/worldborder/shrink 1200s
 tag @a[gamemode=!spectator] add alive
 
 #SPREADPLAYERS
-spreadplayers -250 250 300 1750 true @a[tag=alive,team=!Default]
-spreadplayers -250 250 300 1750 false @a[team=Default]
+spreadplayers 0 0 300 1750 true @a[tag=alive,team=!Default]
+spreadplayers 0 0 300 1750 false @a[team=Default]
 
 execute as @a[tag=alive,team=!Default] at @s run spreadplayers ~ ~ 10 11 false @s
 execute as @a[team=Spectator] run tp @s @r[tag=alive]

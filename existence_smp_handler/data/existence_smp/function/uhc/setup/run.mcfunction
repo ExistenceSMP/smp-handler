@@ -6,8 +6,8 @@ gamerule minecraft:ender_pearls_vanish_on_death true
 gamerule minecraft:fire_spread_radius_around_player 128
 gamerule minecraft:locator_bar false
 
-forceload add -200 200 -300 300
-setworldspawn -250 128 250
+forceload add -50 -50 50 50
+setworldspawn 0 128 0
 
 function existence_smp:uhc/reset
 function existence_smp:uhc/setup/scoreboards
